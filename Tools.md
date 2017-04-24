@@ -14,5 +14,4 @@ Den nye kode skal ligges her: https://github.com/meikdk/BB_WooCommerce
 Nå i udvikler skal i benytte det her framework: https://laravel.com/
 
 **Dropbox**
-
-Jeg forslår at vi mødes 3. maj 2017 kl. 900 hos Solution Team. Så er i bygget at fylde i word dokumentet og starte på en backlog.
+https://www.dropbox.com/work/Solution%20Team%20-%20Projects/Projects%20-%20K%2019s%20Venner%20-%20Basic%20Booking
